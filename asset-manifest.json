@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/fifty-50-bellandur-website/static/css/main.af125080.css",
+    "main.js": "/fifty-50-bellandur-website/static/js/main.03f49494.js",
+    "index.html": "/fifty-50-bellandur-website/index.html",
+    "main.af125080.css.map": "/fifty-50-bellandur-website/static/css/main.af125080.css.map",
+    "main.03f49494.js.map": "/fifty-50-bellandur-website/static/js/main.03f49494.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.af125080.css",
+    "static/js/main.03f49494.js"
+  ]
+}
